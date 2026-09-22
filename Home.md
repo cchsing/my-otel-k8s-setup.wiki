@@ -1,7 +1,7 @@
 Welcome to the my-otel-k8s-setup wiki!
 
 <details close>
-<summary> <h2> Testing </h2> </summary>
+<summary><h2>Testing</h2></summary>
 <br>
 test
 </details>
