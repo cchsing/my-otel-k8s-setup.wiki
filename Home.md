@@ -1,9 +1,11 @@
 Welcome to the my-otel-k8s-setup wiki!
 
-<details close>
+<details open>
+***
 <summary><h2>Testing</h2></summary>
 <br>
 test
+***
 </details>
 
 > [!NOTE]
