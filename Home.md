@@ -2,19 +2,22 @@ Welcome to the my-otel-k8s-setup wiki!
 
 <details open>
 <summary><h2>Changelog or Schedule Updates</h2></summary>
----
+  <blockquote>
   <details open>
   <summary><h3>Year 2026</h3></summary>
+    <blockquote>
     <details>
     <summary>September 2026</summary>
       * Test
     </details>
+    </blockquote>
   </details>
-<hr size="20">
+  </blockquote>
+  <blockquote>
   <details>
   <summary><h3>Year 2027</h3></summary>
   </details>
-<hr>
+  </blockquote>
 </details>
 
 > [!NOTE]
