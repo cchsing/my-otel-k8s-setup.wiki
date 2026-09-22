@@ -10,7 +10,7 @@ Welcome to the my-otel-k8s-setup wiki!
       * Test
     </details>
   </details>
----
+<hr size="20">
   <details>
   <summary><h3>Year 2027</h3></summary>
   </details>
