@@ -3,7 +3,6 @@ Welcome to the my-otel-k8s-setup wiki!
 <details open>
 <hr>
 <summary><h2>Testing</h2></summary>
-<br>
 test
 <hr>
 </details>
